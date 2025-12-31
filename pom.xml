@@ -1,0 +1,14 @@
+package com.klu
+import org.hibernate.sessionFactory
+import org.hibernate.cfg.configuration;
+public class HibernateUtil {
+	private static SessionFactory factory;
+	
+	Static {
+		factory = new Configuration()
+		.configure("hibernate.cfg.xml")
+		.buildSessionFactory();
+	}
+	public static SessionFactory getSessionFactory()
+	return factory;
+}
